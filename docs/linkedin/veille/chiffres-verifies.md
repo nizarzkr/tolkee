@@ -434,3 +434,31 @@ renforce la crédibilité au lieu de l'entamer.
       motivation intrinsèque perçue, l'autonomie ou la compétence perçues (IMI moyen
       relevé : 4,78/7). Taille exacte de l'échantillon non trouvée cette semaine (accès
       restreint) — à confirmer avant toute citation comme chiffre.
+- [ ] Hammedi, W., Leclercq, T. & Steils, N. (2023), *Gamification Myopia: The Need for a
+      Gamification Contingency Approach*, Journal of Service Research, DOI
+      10.1177/10946705231190873 : https://journals.sagepub.com/doi/10.1177/10946705231190873
+      — l'attrait d'un dispositif gamifié s'essoufflerait vite et produirait un
+      désengagement inattendu ; leviers annoncés pour le retarder : une « période de
+      récupération » entre deux cycles de jeu, et le maintien d'un sentiment d'être
+      « proche de gagner ». Repéré via un résumé de vulgarisation IESEG (16 juillet 2026,
+      mêmes auteurs) : https://insights.ieseg.fr/en/resource-center/management-society/how-to-reinforce-the-benefits-of-gamification/
+      — méthode, échantillon et magnitude des effets non confirmés, ni la page SAGE ni le
+      texte complet ouverts cette semaine. Précède et complète directement l'étude
+      bancaire Blanchard & Palazzolo (2025, déjà en attente ci-dessus) sur l'extinction
+      d'un dispositif gamifié. Trouvé le 27 novembre 2026, axe 3.
+- [ ] APQC — Open Standards Benchmarking, mesure « Percentage error for the total sales
+      forecast » : https://www.apqc.org/resources/benchmarking/open-standards-benchmarking/measures/percentage-error-total-sales-forecast
+      — chiffres relevés via sources secondaires convergentes (apqc.org/blog, cfo.com) :
+      erreur médiane de 1,8 % sur la prévision totale de vente, 1,3 % chez les
+      organisations les plus performantes, 2,4 % dans le tiers inférieur. Taille
+      d'échantillon annoncée par une seule source secondaire (7 175 organisations), non
+      confirmée sur la page APQC elle-même. Attention : une édition antérieure d'APQC, sur
+      410 entreprises, donnait une médiane de 2,35 % — éditions à ne pas confondre, date de
+      collecte de l'édition à 1,8 % non confirmée. Trouvé le 27 novembre 2026, axe 2.
+- [ ] ValueSelling Associates — étude relayée par Demand Gen Report le 16 novembre 2026
+      (« Sellers Struggle to Reach the Right Decision-Makers Despite AI Adoption ») :
+      https://www.demandgenreport.com/?p=55348 — revisite les questions d'une étude 2018
+      pour mesurer l'évolution ; taille d'échantillon non trouvée cette semaine. Écarté de
+      la section « ce qui vient de sortir » du 27 novembre (publié onze jours avant,
+      au-delà de la fenêtre stricte des sept jours) — à requalifier si la date de terrain
+      réelle s'avère plus récente que la date de reprise.
