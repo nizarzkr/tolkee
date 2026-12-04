@@ -455,6 +455,38 @@ renforce la crédibilité au lieu de l'entamer.
       confirmée sur la page APQC elle-même. Attention : une édition antérieure d'APQC, sur
       410 entreprises, donnait une médiane de 2,35 % — éditions à ne pas confondre, date de
       collecte de l'édition à 1,8 % non confirmée. Trouvé le 27 novembre 2026, axe 2.
+- [ ] CaptivateIQ — *2026 State of Sales Report* (500 professionnels de la vente aux
+      États-Unis, plateforme Pollfish, terrain décembre 2025, communiqué PR Newswire du
+      18 février 2026, « Nearly Three-Quarters of Salespeople Start Their Fiscal Year
+      "Flying Blind" Without Quotas ») :
+      https://www.prnewswire.com/news-releases/nearly-three-quarters-of-salespeople-start-their-fiscal-year-flying-blind-without-quotas-302691557.html
+      — 71 % démarrent l'exercice fiscal sans quota assigné, 23 % n'ont aucun objectif
+      commercial chiffré, 29 % reçoivent leur objectif en première semaine contre 42 % qui
+      attendent un mois ou plus. CaptivateIQ vend un logiciel de rémunération variable et
+      de pilotage de quotas — juge et partie. Méthodologie complète (pondération, marge
+      d'erreur, répartition sectorielle) non confirmée, communiqué de presse seul ouvert
+      cette semaine. Trouvé le 4 décembre 2026, axe 2.
+- [ ] Keeling, D., Cox, D. & de Ruyter, K. (2020), *Deliberate learning as a strategic
+      mechanism in enabling channel partner sales performance*, Industrial Marketing
+      Management, vol. 90, p. 113-123 : https://sro.sussex.ac.uk/id/eprint/92411/ (version
+      acceptée, DOI exact non confirmé) — 383 partenaires commerciaux (channel partners)
+      d'une entreprise du FT100 ; l'apprentissage délibéré et la pratique délibérée
+      agiraient en médiation en série pour augmenter la performance commerciale, modéré
+      par la préférence du commercial pour les formats d'apprentissage en ligne.
+      Coefficients statistiques exacts et limites méthodologiques non confirmés, texte
+      complet non ouvert cette semaine. Premier résultat trouvé dans cette veille qui
+      applique directement la pratique délibérée d'Ericsson (sources.md, axe 1) à la
+      vente. Échantillon à noter : des partenaires de distribution, pas des commerciaux
+      internes. Trouvé le 4 décembre 2026, axe 1.
+- [ ] Highspot × Dynata — *The Go-To-Market Performance Gap* (463 dirigeants
+      commerciaux/revenue aux États-Unis, en Europe et en Asie-Pacifique, terrain 5-26
+      juin 2025, communiqué Business Wire du 9 septembre 2025) :
+      https://www.highspot.com/go-to-market-performance-gap-2025/ — seulement 28 % des
+      dirigeants disent que l'IA améliore réellement la performance commerciale malgré une
+      adoption massive annoncée, 96 % rapportent une tension liée aux priorités changeantes
+      et aux deals bloqués. Chiffres relevés via recherche web et reprises (martech.org,
+      businesswire), page du rapport complet non ouverte cette semaine. Trouvé le
+      4 décembre 2026, axe 3 — non retenu en tête d'affiche par manque de place.
 - [ ] ValueSelling Associates — étude relayée par Demand Gen Report le 16 novembre 2026
       (« Sellers Struggle to Reach the Right Decision-Makers Despite AI Adoption ») :
       https://www.demandgenreport.com/?p=55348 — revisite les questions d'une étude 2018
