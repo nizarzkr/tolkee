@@ -230,6 +230,14 @@ renforce la crédibilité au lieu de l'entamer.
       difficiles, et tailles d'effet rapportées par ce papier précis (des valeurs
       contradictoires vues en recherche cette semaine : « 90 % » vs « 96 % » des études,
       d entre 0,42 et 0,82 — à démêler à la source)
+      **Piste trouvée le 11 décembre 2026** : le « 90 % » semble bien attribuable à cet
+      article (vu via un résumé d'un rapport DTIC qui le cite), tandis que le « 96 % »
+      (ainsi qu'un « 84 % » distinct) proviendrait d'une **méta-analyse différente** — Mento,
+      Steel & Karren (1987), citée séparément dans la littérature sur le goal-setting. Les
+      deux études pourraient avoir été confondues dans les recherches précédentes. Texte
+      intégral de l'article de 1981 trouvé en accès libre à
+      https://zenodo.org/records/1258559/files/article.pdf (non ouvert cette semaine, proxy
+      bloqué) — à lire avant de trancher.
 - [ ] Gong Labs Trends — « AI vs. Jobs » (juin 2026), citant Deloitte *State of AI in the
       Enterprise* 2026 : https://www.gong.io/trends — chiffre relevé « seulement 25 % des
       entreprises ont fait passer 40 % ou plus de leurs pilotes IA en production » ; ni
@@ -242,6 +250,12 @@ renforce la crédibilité au lieu de l'entamer.
       chiffre ou un sous-échantillon France distinct du panel global (4 050 professionnels,
       22 pays, terrain août-septembre 2025) ou si le communiqué ne fait que repackager ce
       panel global sous un titre français
+      **Chiffre relevé le 11 décembre 2026, même communiqué** : les commerciaux les plus
+      performants seraient **1,7 fois** plus susceptibles d'utiliser des agents IA pour la
+      prospection que les équipes en retrait de résultats ; **87 %** des organisations
+      commerciales utiliseraient déjà l'IA sous une forme ou une autre. Vu via extraits de
+      recherche web uniquement, page Salesforce non ouverte (proxy bloqué). Corrélation
+      déclarative, pas causale.
 - [ ] Forrester — « State of B2B Sales » (pas de lien direct trouvé vers forrester.com) :
       chiffre circulant sur plusieurs blogs d'outils (zeliq.com, trykondo.com, apollo.io)
       « 28 % du temps des commerciaux consacré à la vente » et « productivité en baisse de
@@ -494,3 +508,21 @@ renforce la crédibilité au lieu de l'entamer.
       la section « ce qui vient de sortir » du 27 novembre (publié onze jours avant,
       au-delà de la fenêtre stricte des sept jours) — à requalifier si la date de terrain
       réelle s'avère plus récente que la date de reprise.
+- [ ] Gollwitzer, P.M. & Sheeran, P. (2006), *Implementation intentions and goal
+      achievement: A meta-analysis of effects and processes*, Advances in Experimental
+      Social Psychology, vol. 38, p. 69-119 — texte probable :
+      https://kops.uni-konstanz.de/server/api/core/bitstreams/eb48c8cf-7855-478e-90ec-1ea6d44f8252/content
+      — chiffres relevés via la page de l'unité de recherche de Constance et un résumé tiers
+      (cancercontrol.cancer.gov) : effet d = 0,65 sur l'atteinte d'objectif au-delà de la
+      seule intention d'objectif, sur 94 tests indépendants et plus de 8 000 participants.
+      Jamais cité dans cette veille — premier usage de la théorie des intentions de mise en
+      œuvre (plans « si-alors »). Texte complet non ouvert cette semaine (proxy bloqué),
+      valeurs à confirmer à la source. Trouvé le 11 décembre 2026, axe 1 — croisement de la
+      semaine, à lire avec Casenave & Schmitt (déjà en attente) sur la forme du conseil de
+      coaching.
+- [ ] Michael Page — livre blanc *IA et performance commerciale* (plus de 1 000
+      professionnels de la fonction commerciale en France, 2026, page datée novembre 2026) :
+      https://www.michaelpage.fr/recrutement/tendances-rh/ia-et-performance-commerciale —
+      aucun chiffre vu au-delà de la page d'annonce, deux semaines de suite (déjà relevé le
+      4 décembre 2026, toujours sans résultat chiffré trouvé). Seul signal axe 4 (écosystème
+      français) de ces dernières semaines.
