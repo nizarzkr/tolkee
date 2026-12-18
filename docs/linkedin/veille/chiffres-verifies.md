@@ -526,3 +526,42 @@ renforce la crédibilité au lieu de l'entamer.
       aucun chiffre vu au-delà de la page d'annonce, deux semaines de suite (déjà relevé le
       4 décembre 2026, toujours sans résultat chiffré trouvé). Seul signal axe 4 (écosystème
       français) de ces dernières semaines.
+- [ ] Clari Labs × Censuswide — communiqué du 14 janvier 2026, « New Clari Labs Research
+      Reveals 87% of Enterprises Missed Revenue Targets in 2025 Despite Record AI
+      Investment » : https://www.businesswire.com/news/home/20260114516767/en/New-Clari-Labs-Research-Reveals-87-of-Enterprises-Missed-Revenue-Targets-in-2025-Despite-Record-AI-Investment
+      — 400 CIO/CRO/responsables RevOps d'entreprises nord-américaines de 1 000+ salariés ;
+      87 % ont manqué leur objectif de revenu 2025 malgré des investissements IA records,
+      48 % jugent leurs données de revenu non prêtes pour l'IA. Chiffres annexes relevés sur
+      le blog Clari (non confirmés à la source primaire) : 55 % de signaux de pipe
+      contradictoires selon la source, 57 % d'agents IA pas encore pleinement déployés.
+      Clari vend un logiciel de pilotage de revenu — juge et partie direct. Page primaire non
+      ouverte cette semaine (proxy bloqué). Trouvé le 18 décembre 2026, chiffre de la
+      semaine, axe 2.
+- [ ] Su, Y., Viswanathan, M. & John, G., *The Monetary and Social Effects of Sales Contest
+      Leaderboards*, issu de la thèse *Essays on Sales Gamification* (Université du
+      Minnesota, 2024, dir. George John, lauréate du prix 2023 de thèse doctorale ISBM) :
+      https://conservancy.umn.edu/items/a0be8711-373e-4fd7-a4ff-616e44b414ae (texte complet :
+      https://conservancy.umn.edu/server/api/core/bitstreams/185ef5ae-82ef-4c00-b571-8879ababdfef/content)
+      ou le résumé de l'autrice : https://www.yuanchensu.com/research.html — réponse en U à la
+      divulgation intermédiaire des classements dans un vrai concours commercial : les
+      derniers du classement augmentent leur effort au lieu de se démotiver, contrairement à
+      la prédiction des modèles économiques standards ; identification par la pagination du
+      classement (être en première vs dernière page). Taille d'échantillon annoncée dans une
+      version de conférence INFORMS 2022 : 39 201 agents (à confirmer pour la version finale
+      de 2024). Le résumé de thèse annonce aussi des « conséquences négatives indéniables » de
+      certains éléments de gamification, sans préciser lesquelles dans les extraits
+      disponibles. Aucune des trois pages primaires ouverte cette semaine (proxy bloqué).
+      Trouvé le 18 décembre 2026, croisement de la semaine, premier résultat de cette veille
+      sur les classements dans un vrai concours commercial (axe 1 × axe 3) — à croiser avec
+      Deci & Ryan (déjà en attente) sur la motivation extrinsèque.
+- [ ] Ho, Y.-J., Liu, S. & Wang, L. (2023), *Fun Shopping: A Randomized Field Experiment on
+      Gamification*, Information Systems Research, 34(2), 766-785, DOI 10.1287/isre.2022.1147 :
+      https://pubsonline.informs.org/doi/abs/10.1287/isre.2022.1147 — expérience de terrain
+      randomisée dans l'un des plus grands centres commerciaux d'Asie ; badges et classements
+      augmentent les ventes de 21,5 % et 22,5 % en période de traitement contre 31,7 % pour
+      des coupons, mais en période post-traitement l'effet des badges/classements reste
+      significatif alors que celui des coupons s'efface. Second candidat solide sur
+      l'extinction de la gamification (demandé par `sources.md` depuis le lancement) après
+      Blanchard & Palazzolo (déjà en attente) ; taille d'échantillon exacte non trouvée,
+      contexte retail et non commercial. Trouvé le 18 décembre 2026, axe 3, écarté cette
+      semaine par manque de place.
