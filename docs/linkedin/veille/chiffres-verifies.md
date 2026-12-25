@@ -137,6 +137,13 @@ renforce la crédibilité au lieu de l'entamer.
       taux de gain et le pricing, sans lien visible avec le coaching ou le quota. Les deux
       études RAIN Group (celle-ci et celle citée ci-dessus) pourraient être confondues — à
       démêler avant toute citation du « 472 »
+      **Piste de résolution trouvée le 25 décembre 2026** : il s'agirait en fait d'une seule
+      et même étude. Le guide de coaching RAIN Group cite explicitement ce *Top-Performing
+      Sales Organization Benchmark Report* (472 répondants) comme source des écarts de
+      coaching entre organisations Elite/Top-Performing et les autres. Un flottement persiste
+      sur la description de l'échantillon — tantôt « 472 vendeurs et dirigeants », tantôt
+      « 472 organisations commerciales de taille moyenne et grande » selon la page RAIN Group
+      consultée — à trancher sur le rapport lui-même avant toute citation.
 - [ ] CSO Insights — l'année de l'étude (elle est ancienne, à confirmer avant de la citer)
 - [ ] HubSpot State of Sales — non exploré, rapport annuel à ouvrir
 - [ ] The Bridge Group — *SDR Models, Motions & Metrics* (10ᵉ édition, 351 répondants) :
@@ -565,3 +572,29 @@ renforce la crédibilité au lieu de l'entamer.
       Blanchard & Palazzolo (déjà en attente) ; taille d'échantillon exacte non trouvée,
       contexte retail et non commercial. Trouvé le 18 décembre 2026, axe 3, écarté cette
       semaine par manque de place.
+- [ ] Forrester — *The Forrester Wave™: Revenue Enablement Platforms, Q4 2026* (publié
+      mi-octobre 2026) : https://www.forrester.com/blogs/the-biggest-surprise-from-the-new-revenue-enablement-platforms-wave-isnt-ai/
+      — chiffre relevé via deux billets de blog Forrester indépendants, jamais le rapport
+      Wave complet (payant) : parmi les groupes d'utilisateurs étudiés, les managers de
+      première ligne afficheraient le taux d'adoption le plus bas des plateformes
+      d'enablement commercial. Verbatim relevé : « managers determine whether insights
+      become coaching ». Nombre d'éditeurs évalués et de clients de référence interrogés non
+      confirmé sur une page Forrester primaire. Trouvé le 25 décembre 2026, chiffre de la
+      semaine, axe 1 × axe 3.
+- [ ] Pousa, C. & Mathieu, A. (2015), *Is managerial coaching a source of competitive
+      advantage? Promoting employee self-regulation through coaching*, Coaching: An
+      International Journal of Theory, Research & Practice, 8(1), 20-35, DOI
+      10.1080/17521882.2015.1009134 (dépôt institutionnel :
+      https://thesis.lakeheadu.ca/jspui/bitstream/2453/818/1/Pousa_Is_Managerial_Coaching_2015.pdf)
+      — étude sur 122 conseillers financiers ; le coaching managérial augmenterait le
+      sentiment d'efficacité personnelle (self-efficacy, Bandura), qui médiatiserait
+      entièrement l'effet du coaching sur la performance comportementale et les résultats.
+      Premier usage de la théorie du sentiment d'efficacité personnelle dans cette veille.
+      Coefficients exacts de la médiation non confirmés, texte complet non ouvert cette
+      semaine (proxy bloqué). Trouvé le 25 décembre 2026, croisement de la semaine, axe 1.
+- [ ] Kluger & DeNisi (1996) — précision possible du « plus d'un tiers » déjà en attente
+      ci-dessus : un résumé tiers de l'Open University (https://www.open.ac.uk/blogs/SallyJordan/?p=267)
+      avance « plus de 38 % des effets négatifs sur 131 études », un chiffre plus précis que
+      le « plus d'un tiers » généralement cité par les auteurs eux-mêmes. Source secondaire
+      uniquement (blog, pas l'article) — à confirmer ou écarter sur le texte complet avant
+      toute citation du 38 %. Relevé le 25 décembre 2026.
